@@ -650,7 +650,7 @@ export const PAGE_TEXT = {
     contactH1: "Book a project consultation",
     contactLead:
       "Tell us what you sell and who the customer is. We prepare a first visual sample of how the business could look online, then take the brief to WhatsApp. POWER SHIFT is based in Cairo and builds for Egypt and the GCC.",
-    contactMetaTitle: "Contact Power Shift | Book a Scope Call — Cairo",
+    contactMetaTitle: "Book a Project Consultation | Power Shift Cairo",
     contactMetaDesc:
       "Book a project consultation on WhatsApp or email. We reply with scope questions before any price. Cairo studio for Egypt and the GCC — 101 Google reviews.",
     errorCode: "404",

@@ -50,6 +50,10 @@ function mountPageLoad() {
   return veil;
 }
 
+function clearPageLoad() {
+  document.querySelectorAll(".ps-load").forEach((veil) => veil.remove());
+}
+
 function playPageEnter(reduce) {
   let arriving = false;
   try {
@@ -62,7 +66,27 @@ function playPageEnter(reduce) {
   const veil = mountPageLoad();
   veil.classList.add("is-on");
   window.setTimeout(() => veil.classList.remove("is-on"), 220);
-  window.setTimeout(() => veil.remove(), 460);
+  window.setTimeout(() => {
+    if (veil.isConnected) veil.remove();
+  }, 460);
+}
+
+let leaveTimer = 0;
+
+function cancelPageLeave() {
+  if (leaveTimer) {
+    window.clearTimeout(leaveTimer);
+    leaveTimer = 0;
+  }
+  clearPageLoad();
+}
+
+function watchPageRestore() {
+  window.addEventListener("pagehide", cancelPageLeave);
+  window.addEventListener("popstate", cancelPageLeave);
+  window.addEventListener("pageshow", (event) => {
+    if (event.persisted) cancelPageLeave();
+  });
 }
 
 function bindPageLeave(reduce) {
@@ -78,13 +102,19 @@ function bindPageLeave(reduce) {
     } catch {
       /* ignore */
     }
-    window.setTimeout(() => window.location.assign(anchor.href), 340);
+    if (leaveTimer) window.clearTimeout(leaveTimer);
+    const href = anchor.href;
+    leaveTimer = window.setTimeout(() => {
+      leaveTimer = 0;
+      window.location.assign(href);
+    }, 340);
   });
 }
 
 export function initMotion() {
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduce) document.documentElement.classList.add("reduce-motion");
+  watchPageRestore();
   playPageEnter(reduce);
   bindPageLeave(reduce);
 
@@ -122,10 +152,12 @@ export function initMotion() {
   const applyScroll = () => {
     const y = window.scrollY / scrollRange;
     if (bar) bar.style.transform = `scaleX(${Math.min(1, Math.max(0, y))})`;
-    if (stickyBar) stickyBar.classList.add("is-visible");
-    if (visual && !reduce) {
-      visual.style.transform = `translate3d(0, ${Math.min(window.scrollY, 520) * 0.08}px, 0)`;
+    if (stickyBar) {
+      const hero = document.querySelector(".hero");
+      const pastHero = hero ? hero.getBoundingClientRect().bottom < 96 : window.scrollY > 480;
+      stickyBar.classList.toggle("is-visible", pastHero);
     }
+    if (visual) visual.style.transform = "";
     ticking = false;
   };
   const onScroll = () => {

@@ -1,4 +1,4 @@
-import { t, getLang } from "./i18n.js?v=20261121h";
+import { t, getLang } from "./i18n.js?v=20261213a";
 import { PROJECTS } from "./content.js?v=20261121c";
 import { CONFIG } from "./config.js?v=20260831a";
 import { buildWhatsAppUrl } from "./whatsapp.js?v=20260829h";

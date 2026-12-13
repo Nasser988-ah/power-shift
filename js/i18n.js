@@ -1,5 +1,5 @@
 import { CONFIG } from "./config.js?v=20260831a";
-import { COPY } from "./content.js?v=20261121c";
+import { COPY } from "./content.js?v=20261213b";
 import { track } from "./analytics.js?v=20261110a";
 
 const KEY = CONFIG.langKey;

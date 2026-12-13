@@ -141,9 +141,9 @@ export const COPY = {
   en: {
     dir: "ltr",
     htmlLang: "en",
-    metaTitle: "Power Shift | Software Studio in Cairo",
+    metaTitle: "Software Development Company in Cairo | Power Shift",
     metaDesc:
-      "Power Shift is a Cairo studio for company websites, shops, and operations software in Egypt and the GCC. Book a project consultation.",
+      "Software development company in Cairo. We build company websites, shops, and custom software for businesses in Egypt and the GCC. Book a consultation.",
     skip: "Skip to content",
     a11y: {
       primaryNav: "Primary",
@@ -182,11 +182,11 @@ export const COPY = {
     },
     lang: { en: "EN", ar: "عربي", switchTo: "العربية" },
     hero: {
-      kicker: "Web & software studio · Cairo · Egypt & GCC",
-      seoH1: "Power Shift — a software studio in Cairo",
-      h1a: "We build websites and software",
-      h1b: "for businesses that need both to work.",
-      lead: "A company website the customer can open, understand, and enquire from. Built in Cairo for Egypt and the GCC.",
+      kicker: "Software development · Cairo",
+      seoH1: "Company websites and software, built in Cairo.",
+      h1a: "Company websites and software,",
+      h1b: "built in Cairo.",
+      lead: "Power Shift builds the website a customer can open, and the software the business runs on. For owners in Egypt and the GCC. Book a consultation — we work from Cairo, with no walk-in office.",
       proof: "Live work you can open",
       proof2: "Arabic, English, and RTL included",
       shotName: "VIA Holidays",
@@ -483,6 +483,18 @@ export const COPY = {
       title: "Straight answers before you message.",
       items: [
         {
+          q: "What is Power Shift?",
+          a: "Power Shift is a software development company in Cairo. We build company websites, shops, and custom software for businesses in Egypt and the GCC. We work remotely from Cairo. There is no walk-in office. The next step is a project consultation.",
+        },
+        {
+          q: "Do you build mobile apps?",
+          a: "A mobile app is not the default project. We build company websites and the software a business runs on. We add an app only when that system needs one.",
+        },
+        {
+          q: "Which page matches what I need?",
+          a: "A company website in Egypt starts on the web development page. A Cairo brief starts on website development in Cairo. A shop starts on ecommerce website development. The look of a company site starts on web design in Egypt. A system the team uses every day starts on custom software development.",
+        },
+        {
           q: "How do we start?",
           a: "Book a project consultation. Three short questions, then WhatsApp with your brief already written. We use the call to decide what to build — not to send a pitch deck.",
         },
@@ -574,7 +586,7 @@ export const COPY = {
     waPrefill: "Hi POWER SHIFT, I would like to book a project consultation for my company.",
     footer: {
       rights: "All rights reserved.",
-      note: "Software studio · Cairo · Egypt · GCC · International",
+      note: "Software company in Cairo · Egypt · GCC",
       contact: "Contact",
       whatsapp: "WhatsApp",
       follow: "Follow",
@@ -589,9 +601,9 @@ export const COPY = {
   ar: {
     dir: "rtl",
     htmlLang: "ar",
-    metaTitle: "باور شيفت | استوديو مواقع وبرمجيات في القاهرة",
+    metaTitle: "شركة برمجيات في القاهرة | باور شيفت",
     metaDesc:
-      "باور شيفت استوديو في القاهرة لمواقع الشركات والمتاجر وأنظمة التشغيل في مصر والخليج. تصميم موقع الشركة له صفحته، والاستشارة من هنا.",
+      "شركة برمجيات في القاهرة. نبني مواقع الشركات والمتاجر والأنظمة لأصحاب الأعمال في مصر والخليج. احجز استشارة للمشروع.",
     skip: "انتقل إلى المحتوى",
     a11y: {
       primaryNav: "القائمة الرئيسية",
@@ -630,11 +642,11 @@ export const COPY = {
     },
     lang: { en: "EN", ar: "عربي", switchTo: "English" },
     hero: {
-      kicker: "استوديو مواقع وبرمجيات · القاهرة · مصر والخليج",
-      seoH1: "باور شيفت — استوديو مواقع وبرمجيات في القاهرة",
-      h1a: "نبني مواقع وأنظمة",
-      h1b: "لأصحاب الشركات الذين يحتاجون إلى العمل عبر الإنترنت.",
-      lead: "موقع شركة يفهمه العميل من الموبايل، ويرسل منه الاستفسار. نبنيه من القاهرة لمصر والخليج.",
+      kicker: "برمجيات · القاهرة",
+      seoH1: "مواقع الشركات والأنظمة، من القاهرة.",
+      h1a: "مواقع الشركات والأنظمة،",
+      h1b: "من القاهرة.",
+      lead: "باور شيفت تبني الموقع الذي يفتحه العميل، والنظام الذي يعمل به النشاط. لأصحاب الأعمال في مصر والخليج. احجز استشارة. نعمل من القاهرة، بلا مكتب لاستقبال الزوار.",
       proof: "أعمال حقيقية يمكنك فتحها الآن",
       proof2: "عربي وإنجليزي بدعم RTL كامل",
       shotName: "VIA Holidays",
@@ -931,6 +943,18 @@ export const COPY = {
       title: "إجابات مباشرة قبل أن تراسلنا.",
       items: [
         {
+          q: "ما هي باور شيفت؟",
+          a: "باور شيفت شركة برمجيات في القاهرة. نبني مواقع الشركات والمتاجر والأنظمة لأصحاب الأعمال في مصر والخليج. العمل عن بُعد من القاهرة، بلا مكتب لاستقبال الزوار. الخطوة التالية استشارة للمشروع.",
+        },
+        {
+          q: "هل تبرمجون تطبيقات موبايل؟",
+          a: "تطبيق الموبايل ليس المشروع الافتراضي. نبني موقع الشركة والنظام الذي يعمل به النشاط. نضيف تطبيقًا فقط إذا احتاج النظام إليه.",
+        },
+        {
+          q: "أي صفحة تناسب طلبي؟",
+          a: "موقع الشركة له صفحة تصميم موقع شركة. العيادة، ومكتب المحاماة، ومكتب المحاسبة، وشركة العقارات، لكل منها صفحتها. إن لم تعرف أيها، ابدأ بالاستشارة ونحدد النسخة الأولى.",
+        },
+        {
           q: "كيف نبدأ؟",
           a: "اضغط «احجز استشارة للمشروع». ثلاثة أسئلة، ثم يفتح واتساب وتفاصيل المشروع مكتوبة. الاستشارة لعشرين دقيقة، نحدد فيها ما يُبنى.",
         },
@@ -1018,7 +1042,7 @@ export const COPY = {
     },
     footer: {
       rights: "جميع الحقوق محفوظة.",
-      note: "استوديو برمجيات · القاهرة · مصر · الخليج · الأسواق الدولية",
+      note: "شركة برمجيات في القاهرة · مصر · الخليج",
       contact: "تواصل",
       whatsapp: "واتساب",
       follow: "تابعنا",

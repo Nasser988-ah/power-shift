@@ -7,7 +7,7 @@ import { commercialPages } from "./commercial-landings.mjs";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ORIGIN = "https://www.powershift.space";
 const OG = `${ORIGIN}/assets/og/og-cover.png`;
-const V = { boot: "20261002a", app: "20261110a", pages: "20261002a", main: "20261110a" };
+const V = { boot: "20261002a", app: "20261213b", pages: "20261002a", main: "20261213b" };
 
 const PATHS = {
   egyptAr: "/ar/تصميم-مواقع-مصر",
@@ -268,13 +268,13 @@ function stripTags(html) {
   return html.replace(/<[^>]+>/g, "");
 }
 
-function dialog(t) {
+function dialog(t, title) {
   return `    <dialog class="dialog" id="project-dialog" aria-labelledby="wizard-title">
       <div class="dialog-inner">
         <div class="dialog-head">
           <div>
             <p class="kicker" data-i18n="qualify.kicker">${t.kickerStart}</p>
-            <h2 id="wizard-title" data-i18n="wizard.dialogLabel">${t.start}</h2>
+            <h2 id="wizard-title" data-i18n="wizard.dialogLabel">${title || t.start}</h2>
           </div>
           <button class="icon-btn" type="button" data-close-wizard aria-label="${t.close}" data-i18n-aria="cta.close">×</button>
         </div>
@@ -506,7 +506,7 @@ ${jsonLd(schema)}
               : `<a class="btn btn-ghost" href="https://wa.me/201553766199" data-wa data-ps-event="whatsapp_cta" data-ps-label="${p.id}">${esc(p.waCta)}</a>`
           }
         </div>
-        <p class="landing-proof"><a href="${c.reviews}"><span aria-hidden="true">★★★★★</span> ${esc(p.proof)}</a></p>
+        <p class="landing-proof"><a href="https://www.google.com/maps?cid=9594612568628558991" target="_blank" rel="noopener"><span aria-hidden="true">★★★★★</span> ${esc(p.proof)}</a></p>
       </header>
 
 ${p.offer ? offerSection(p) : ""}
@@ -561,7 +561,7 @@ ${faqSection(p.faqKicker, p.faqTitle, p.faq)}
       <a class="btn btn-primary btn-sticky-start" href="${c.contact}" data-open-wizard data-wizard-type="${p.wizard}" data-ps-event="prototype_cta" data-ps-label="${p.id}-sticky">${esc(p.ctaShort || p.cta)}</a>
       <a class="btn btn-mint btn-sticky-wa" href="https://wa.me/201553766199" data-wa data-i18n="cta.whatsapp">${t.whatsapp}</a>
     </div>
-${dialog(t)}
+${dialog(t, p.dialogTitle)}
     <script type="module" src="/js/main.js?v=${V.main}"></script>
   </body>
 </html>
@@ -801,9 +801,9 @@ ${readingCards([
     alternates: { en: PATHS.egyptEn, ar: PATHS.egyptAr },
     langSwitch: { en: PATHS.egyptEn, ar: PATHS.egyptAr },
     wizard: "website",
-    title: "Web Design Company in Egypt | Business Websites by Power Shift Cairo",
+    title: "Web Design Company in Egypt | Power Shift",
     description:
-      "Website design and development in Cairo for companies, clinics, law offices and shops in Egypt. Arabic and English, WhatsApp-first enquiries, a written scope before price. 101 Google reviews.",
+      "Web design company in Egypt for company websites, clinics, law offices, and shops. Built in Cairo, in Arabic and English, with a written scope before any price. 101 Google reviews.",
     crumb: "Web design in Egypt",
     kicker: "Web design & development in Egypt",
     h1: "Web design in Egypt for companies that need enquiries, not just a homepage",
@@ -917,6 +917,7 @@ ${readingCards([
     faqKicker: "FAQ",
     faqTitle: "Answers before you send a brief",
     faq: [
+      ["Are you a web design company in Egypt?", "Yes. Power Shift designs and builds company websites from Cairo for businesses in Egypt and the GCC. The page should explain the business and give the customer a way to enquire. Book a consultation to decide the first version."],
       ["How much does a website cost in Egypt?", 'There is no single price. Cost follows pages, languages, content, integrations and features, and we set it after the scope is clear. Read <a href="/blog/how-much-does-a-website-cost-in-egypt.html">what changes website cost</a>.'],
       ["How long does a website take?", 'Timing depends on size, content readiness, languages and features, and is written into the scope before work starts. Late copy and photos are the most common delay — see <a href="/blog/how-long-does-it-take-to-build-a-website.html">website timelines</a>.'],
       ["Do you build Arabic and English websites?", "Yes, when it is part of the scope. Interface, copy and RTL are built together rather than bolted on at the end."],

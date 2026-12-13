@@ -163,6 +163,7 @@ ${readingCards([
       faqKicker: "FAQ",
       faqTitle: "Before you brief a web development company",
       faq: [
+        ["Are you a web development company in Egypt?", "Yes. Power Shift is based in Cairo and develops company websites, landing pages, and shops for businesses in Egypt and the GCC. Book a consultation and we write what belongs in the first version."],
         ["How much does web development cost in Egypt?", 'There is no single price. Cost follows pages, languages, content and features, and we set it after the scope is clear. Read <a href="/blog/how-much-does-a-website-cost-in-egypt.html">what changes website cost</a>.'],
         ["Do you include domain and hosting?", "On website and shop projects, the first year of domain and hosting is included in the quote. Accounts stay in your company name."],
         ["Who owns the website?", "You do. Files and admin access are handed over. That is written into the scope."],
@@ -295,7 +296,7 @@ ${readingCards([
       alternates: { en: PATHS.cairoEn, ar: PATHS.cairoAr },
       langSwitch: { en: PATHS.cairoEn, ar: PATHS.cairoAr },
       wizard: "website",
-      title: "Website Development in Cairo | Web Design Company in Cairo — Power Shift",
+      title: "Website Development in Cairo | Power Shift",
       description:
         "Website development in Cairo for companies, clinics and shops. A remote-first studio based in Cairo — WhatsApp, preview links, written scope. Arabic and English. 101 Google reviews.",
       crumb: "Website development in Cairo",
@@ -374,6 +375,7 @@ ${readingCards([
       faqKicker: "FAQ",
       faqTitle: "Working with a Cairo web studio",
       faq: [
+        ["Do you develop websites in Cairo?", "Yes. Power Shift is based in Cairo. We build company websites, shops, and landing pages for businesses in Cairo, the rest of Egypt, and the GCC. There is no walk-in office. You brief us on WhatsApp and review a preview link."],
         ["Do you have an office in Cairo I can visit?", "We are remote-first in Cairo and do not operate a public walk-in office. You brief and review online."],
         ["Do you only work with Cairo clients?", "No. Cairo is where we sit. We also work across Egypt and remotely with GCC companies."],
         ["Who owns the domain?", "You do. On website projects the first year of domain and hosting is included in the quote, in your company account."],
@@ -728,6 +730,7 @@ ${readingCards([
       faqKicker: "FAQ",
       faqTitle: "Before you brief an ecommerce build",
       faq: [
+        ["Do you build ecommerce websites in Egypt?", "Yes, when a shop is the right shape. Power Shift in Cairo builds catalogues, carts, WhatsApp orders, and checkout for businesses in Egypt. We will say if a catalogue is enough before we quote a full shop."],
         ["How much does ecommerce website development cost in Egypt?", 'It follows products, order path, languages and who enters the catalogue. Read <a href="/blog/how-much-does-a-website-cost-in-egypt.html">what changes cost</a>.'],
         ["Can orders go to WhatsApp instead of payment?", 'Yes. <a href="/work/adam.html">Adam Trending</a> completes the cart on WhatsApp.'],
         ["Do you connect payment and shipping?", "When it is in the scope. We agree the provider before we build."],

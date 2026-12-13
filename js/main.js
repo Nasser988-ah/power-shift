@@ -1,9 +1,9 @@
 import { bindTrackedClicks, track } from "./analytics.js?v=20261110a";
-import { initI18n, getLang, t } from "./i18n.js?v=20261121h";
-import { initPageI18n } from "./page-i18n.js?v=20261120b";
+import { initI18n, getLang, t } from "./i18n.js?v=20261213b";
+import { initPageI18n } from "./page-i18n.js?v=20261213a";
 import { initNav } from "./nav.js?v=20261121g";
-import { initWizard, renderWork } from "./wizard.js?v=20261121b";
-import { initMotion } from "./motion.js?v=20261121i";
+import { initWizard, renderWork } from "./wizard.js?v=20261213a";
+import { initMotion } from "./motion.js?v=20261213c";
 import { pageWhatsAppUrl, similarWorkUrl, reviewWhatsAppUrl } from "./whatsapp.js?v=20261121a";
 import { CONFIG } from "./config.js?v=20260831a";
 import { PROJECTS } from "./content.js?v=20261002a";
@@ -137,7 +137,7 @@ function year() {
 }
 
 function decoratePhoneCtas() {
-  document.querySelectorAll(".btn-sticky-start, .btn-sticky-wa").forEach((btn) => {
+  document.querySelectorAll(".btn-sticky-wa").forEach((btn) => {
     if (btn.querySelector(".btn-ico")) return;
     const key = btn.getAttribute("data-i18n");
     const label = document.createElement("span");
@@ -147,7 +147,7 @@ function decoratePhoneCtas() {
     }
     label.textContent = btn.textContent.trim();
     const ico = document.createElement("span");
-    ico.className = btn.classList.contains("btn-sticky-wa") ? "btn-ico btn-ico-wa" : "btn-ico btn-ico-chat";
+    ico.className = "btn-ico btn-ico-wa";
     ico.setAttribute("aria-hidden", "true");
     btn.replaceChildren(ico, label);
   });
